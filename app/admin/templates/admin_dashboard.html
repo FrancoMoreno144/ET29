@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Panel de Administración - ET29{% endblock %}
+
+{% block content %}
+  <h2>Bienvenido, Administrador</h2>
+
+  <div class="row mt-4">
+    {% for key, value in stats.items() %}
+    <div class="col-md-3">
+      <div class="card text-center shadow-sm">
+        <div class="card-body">
+          <h5 class="card-title text-capitalize">{{ key }}</h5>
+          <p class="card-text fs-3 fw-bold">{{ value }}</p>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+{% endblock %}
